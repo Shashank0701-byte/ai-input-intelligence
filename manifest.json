@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "AI Input Intelligence (Prototype)",
+  "version": "0.1",
+  "description": "Intent-aware sentence completion at the input layer",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ]
+}
